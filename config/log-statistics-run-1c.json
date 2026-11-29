@@ -1,8 +1,8 @@
 {
- "last_run": 15428,
- "last_job": "46237278748",
- "last_title": "Sprint №15428(46237278748) 29.11.2026 10:18:19",
- "last_at": "2026-11-29T10:18:19.938227+03:00",
+ "last_run": 15429,
+ "last_job": "46237664249",
+ "last_title": "Sprint №15429(46237664249) 29.11.2026 10:23:12",
+ "last_at": "2026-11-29T10:23:12.530950+03:00",
  "last_created": 0,
  "last_updated": 0,
  "last_failed": 0,
@@ -14,15 +14,15 @@
  "last_unknown_statuses": [],
  "a19_conflicts": 0,
  "mode": "incremental",
- "snapshot_generated_at": "2026-11-29T07:18:17Z",
+ "snapshot_generated_at": "2026-11-29T07:23:10Z",
  "resumed": false,
  "resume_skipped": 0,
- "runs_total": 10844,
- "runs_ok": 10713,
+ "runs_total": 10845,
+ "runs_ok": 10714,
  "runs_error": 0,
  "created_total": 102,
  "updated_total": 191,
- "skipped_total": 3582337,
+ "skipped_total": 3582708,
  "failed_total": 0,
- "last_ok_at": "2026-11-29T07:18:21.000Z"
+ "last_ok_at": "2026-11-29T07:23:14.000Z"
 }
