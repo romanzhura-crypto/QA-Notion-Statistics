@@ -1,37 +1,55 @@
 {
- "last_run": 15767,
+ "last_run": 15769,
  "last_job": [
   {
-   "id": "428e17b6-8482-80a6-ab33-d9df376c6b2c",
-   "tid": "APS-1C-498",
-   "u": "https://app.notion.com/p/428e17b6848280a6ab33d9df376c6b2c",
+   "id": "422e17b6-8482-8071-8b13-eafb4e9444dd",
+   "tid": "APS-1C-480",
+   "u": "https://app.notion.com/p/10-422e17b6848280718b13eafb4e9444dd",
    "r": [],
    "p": "1C",
-   "d": "Смоляков Павел",
-   "s": "Ready For Dev",
-   "e": null,
+   "d": "Евгений Мазай",
+   "s": "Ready For Release",
+   "e": 50.0,
    "t": null,
-   "n": "Изменить время в з/н",
-   "n_full": "Изменить время в з/н",
-   "start": "2026-11-30T14:32:00.000+03:00",
-   "created": "2026-11-30T11:32:00.000Z",
-   "edited": "2026-11-30T11:35:00.000Z",
+   "n": "Добавить печатную форму “Инвентаризационная опись (10-инв)”   ",
+   "n_full": "Добавить печатную форму “Инвентаризационная опись (10-инв)”   ",
+   "start": "2026-11-24T16:17:00.000+03:00",
+   "created": "2026-11-24T13:17:00.000Z",
+   "edited": "2026-11-30T11:41:00.000Z",
    "history": [
     {
      "s": "New",
-     "days": 0.004166666666666667,
-     "from": "2026-11-30T11:33:00.000Z",
+     "days": 0.0006944444444444445,
+     "from": "2026-11-24T13:18:00.000Z",
+     "to": "2026-11-24T13:19:00.000Z"
+    },
+    {
+     "s": "Analysis/Design",
+     "days": 0.7590277777777777,
+     "from": "2026-11-24T13:19:00.000Z",
+     "to": "2026-11-25T07:32:00.000Z"
+    },
+    {
+     "s": "Development",
+     "days": 5.022916666666666,
+     "from": "2026-11-25T07:32:00.000Z",
+     "to": "2026-11-30T08:05:00.000Z"
+    },
+    {
+     "s": "Testing",
+     "days": 0.15486111111111112,
+     "from": "2026-11-30T08:05:00.000Z",
      "to": null
     }
    ]
   },
   null,
-  "428e17b6-8482-8112-90a3-fe9764ce2430",
+  "422e17b6-8482-81e1-bb6e-c5e6c6584c14",
   {
    "object": "page",
-   "id": "428e17b6-8482-8112-90a3-fe9764ce2430",
-   "created_time": "2026-11-30T11:33:00.000Z",
-   "last_edited_time": "2026-11-30T11:33:00.000Z",
+   "id": "422e17b6-8482-81e1-bb6e-c5e6c6584c14",
+   "created_time": "2026-11-24T13:18:00.000Z",
+   "last_edited_time": "2026-11-30T08:08:00.000Z",
    "created_by": {
     "object": "user",
     "id": "3d4e17b6-8482-81db-83e8-00272b3a57ee"
@@ -60,9 +78,9 @@
        {
         "type": "status",
         "status": {
-         "id": "nyv~",
-         "name": "Ready For Dev",
-         "color": "blue"
+         "id": "z}o]",
+         "name": "Ready For Release",
+         "color": "green"
         }
        }
       ],
@@ -105,7 +123,7 @@
          {
           "type": "text",
           "text": {
-           "content": "Изменить время в з/н",
+           "content": "Добавить п",
            "link": null
           },
           "annotations": {
@@ -116,7 +134,41 @@
            "code": false,
            "color": "default"
           },
-          "plain_text": "Изменить время в з/н",
+          "plain_text": "Добавить п",
+          "href": null
+         },
+         {
+          "type": "text",
+          "text": {
+           "content": "ечатную форму “Инвентаризационная опись (10-инв)”",
+           "link": null
+          },
+          "annotations": {
+           "bold": true,
+           "italic": false,
+           "strikethrough": false,
+           "underline": false,
+           "code": false,
+           "color": "default"
+          },
+          "plain_text": "ечатную форму “Инвентаризационная опись (10-инв)”",
+          "href": null
+         },
+         {
+          "type": "text",
+          "text": {
+           "content": "   ",
+           "link": null
+          },
+          "annotations": {
+           "bold": false,
+           "italic": false,
+           "strikethrough": false,
+           "underline": false,
+           "code": false,
+           "color": "default"
+          },
+          "plain_text": "   ",
           "href": null
          }
         ]
@@ -142,7 +194,7 @@
       {
        "type": "text",
        "text": {
-        "content": "New",
+        "content": "Testing",
         "link": null
        },
        "annotations": {
@@ -153,7 +205,7 @@
         "code": false,
         "color": "default"
        },
-       "plain_text": "New",
+       "plain_text": "Testing",
        "href": null
       }
      ]
@@ -162,7 +214,7 @@
      "id": "QgrY",
      "type": "date",
      "date": {
-      "start": "2026-11-30T11:33:00.000+00:00",
+      "start": "2026-11-30T08:05:00.000+00:00",
       "end": null,
       "time_zone": null
      }
@@ -175,7 +227,25 @@
     "Segments": {
      "id": "W%3DMs",
      "type": "rich_text",
-     "rich_text": []
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "[{\"s\":\"New\",\"from\":\"2026-11-24T13:18:00.000Z\",\"to\":\"2026-11-24T13:19:00.000Z\"},{\"s\":\"Analysis/Design\",\"from\":\"2026-11-24T13:19:00.000Z\",\"to\":\"2026-11-25T07:32:00.000Z\"},{\"s\":\"Development\",\"from\":\"2026-11-25T07:32:00.000Z\",\"to\":\"2026-11-30T08:05:00.000Z\"}]",
+        "link": null
+       },
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       },
+       "plain_text": "[{\"s\":\"New\",\"from\":\"2026-11-24T13:18:00.000Z\",\"to\":\"2026-11-24T13:19:00.000Z\"},{\"s\":\"Analysis/Design\",\"from\":\"2026-11-24T13:19:00.000Z\",\"to\":\"2026-11-25T07:32:00.000Z\"},{\"s\":\"Development\",\"from\":\"2026-11-25T07:32:00.000Z\",\"to\":\"2026-11-30T08:05:00.000Z\"}]",
+       "href": null
+      }
+     ]
     },
     "ID": {
      "id": "WzeW",
@@ -187,7 +257,7 @@
         "type": "unique_id",
         "unique_id": {
          "prefix": "APS-1C",
-         "number": 498
+         "number": 480
         }
        }
       ],
@@ -197,7 +267,7 @@
     "Analysis/Design": {
      "id": "%5B%3A%3Em",
      "type": "number",
-     "number": 0
+     "number": 0.7590277777777777
     },
     "Ready For Release": {
      "id": "%5CpS_",
@@ -214,7 +284,7 @@
      "type": "formula",
      "formula": {
       "type": "number",
-      "number": 0
+      "number": 5.8
      }
     },
     "Merged": {
@@ -232,7 +302,7 @@
      "type": "relation",
      "relation": [
       {
-       "id": "428e17b6-8482-80a6-ab33-d9df376c6b2c"
+       "id": "422e17b6-8482-8071-8b13-eafb4e9444dd"
       }
      ],
      "has_more": false
@@ -256,9 +326,9 @@
        {
         "type": "select",
         "select": {
-         "id": "d1bd362b-48fc-414c-9593-8279ee28aaa4",
-         "name": "Смоляков Павел",
-         "color": "green"
+         "id": "2f53a7c9-60b5-4acc-9e1d-3489ee243c1a",
+         "name": "Евгений Мазай",
+         "color": "blue"
         }
        }
       ],
@@ -270,18 +340,18 @@
      "type": "unique_id",
      "unique_id": {
       "prefix": null,
-      "number": 387
+      "number": 370
      }
     },
     "Development": {
      "id": "t%3Ctf",
      "type": "number",
-     "number": 0
+     "number": 5.022916666666666
     },
     "New": {
      "id": "vxtn",
      "type": "number",
-     "number": 0
+     "number": 0.0006944444444444445
     },
     "Testing": {
      "id": "zSDh",
@@ -295,7 +365,7 @@
       {
        "type": "text",
        "text": {
-        "content": "Sprint: Изменить время [428e17b6-8482-80a6-ab33-d9df376c6b2c]",
+        "content": "Sprint: Добавить печатн форма «Инвентаризационная опись (10-инв)» [422e17b6-8482-8071-8b13-eafb4e9444dd]",
         "link": null
        },
        "annotations": {
@@ -306,39 +376,39 @@
         "code": false,
         "color": "default"
        },
-       "plain_text": "Sprint: Изменить время [428e17b6-8482-80a6-ab33-d9df376c6b2c]",
+       "plain_text": "Sprint: Добавить печатн форма «Инвентаризационная опись (10-инв)» [422e17b6-8482-8071-8b13-eafb4e9444dd]",
        "href": null
       }
      ]
     }
    },
-   "url": "https://app.notion.com/p/Sprint-428e17b6-8482-80a6-ab33-d9df376c6b2c-428e17b68482811290a3fe9764ce2430",
+   "url": "https://app.notion.com/p/Sprint-10-422e17b6-8482-8071-8b13-eafb4e944-422e17b6848281e1bb6ec5e6c6584c14",
    "public_url": null
   },
   377
  ],
- "last_title": "Sprint №15767(46410965150) 30.11.2026 14:39:16",
- "last_at": "2026-11-30T14:39:16.306365+03:00",
+ "last_title": "Sprint №15769(46412467099) 30.11.2026 14:48:13",
+ "last_at": "2026-11-30T14:48:13.983238+03:00",
  "last_created": 0,
  "last_updated": 1,
  "last_failed": 0,
  "last_skipped": 376,
- "last_duration_s": 2.7,
+ "last_duration_s": 2.9,
  "last_archived_empty": 0,
  "last_archived_dup": 0,
  "last_archived_unlinked": 0,
  "last_unknown_statuses": [],
  "a19_conflicts": 0,
  "mode": "incremental",
- "snapshot_generated_at": "2026-11-30T11:39:14Z",
+ "snapshot_generated_at": "2026-11-30T11:48:11Z",
  "resumed": false,
  "resume_skipped": 0,
- "runs_total": 11176,
- "runs_ok": 11041,
+ "runs_total": 11177,
+ "runs_ok": 11042,
  "runs_error": 0,
  "created_total": 108,
- "updated_total": 203,
- "skipped_total": 3705661,
+ "updated_total": 204,
+ "skipped_total": 3706037,
  "failed_total": 0,
- "last_ok_at": "2026-11-30T11:39:19.000Z"
+ "last_ok_at": "2026-11-30T11:48:16.000Z"
 }
