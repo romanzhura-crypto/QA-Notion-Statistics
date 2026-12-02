@@ -1,28 +1,408 @@
 {
- "last_run": 16339,
- "last_job": "46881207376",
- "last_title": "Sprint №16339(46881207376) 02.12.2026 15:28:47",
- "last_at": "2026-12-02T15:28:47.433289+03:00",
+ "last_run": 16344,
+ "last_job": [
+  {
+   "id": "428e17b6-8482-803f-acdb-f99415bc88cd",
+   "tid": "APS-1C-494",
+   "u": "https://app.notion.com/p/428e17b68482803facdbf99415bc88cd",
+   "r": [],
+   "p": "1C",
+   "d": "Владимир Чернявский",
+   "s": "Testing",
+   "e": null,
+   "t": null,
+   "n": "Исправление валюты расчёта в  “Отчет по продажам и наценке” для ДКП и реализации в иностранной валюте",
+   "n_full": "Исправление валюты расчёта в  “Отчет по продажам и наценке” для ДКП и реализации в иностранной валюте",
+   "start": "2026-11-30T09:42:00.000+03:00",
+   "created": "2026-11-30T06:42:00.000Z",
+   "edited": "2026-12-02T12:35:00.000Z",
+   "history": [
+    {
+     "s": "Analysis/Design",
+     "days": 0.005555555555555556,
+     "from": "2026-11-30T06:53:00.000Z",
+     "to": "2026-11-30T07:01:00.000Z"
+    },
+    {
+     "s": "Testing",
+     "days": 0.9298611111111111,
+     "from": "2026-11-30T07:01:00.000Z",
+     "to": "2026-12-01T05:20:00.000Z"
+    },
+    {
+     "s": "Development",
+     "days": 1.3159722222222223,
+     "from": "2026-12-01T05:20:00.000Z",
+     "to": null
+    }
+   ]
+  },
+  null,
+  "428e17b6-8482-81ed-ad5f-e13cdd67ae68",
+  {
+   "object": "page",
+   "id": "428e17b6-8482-81ed-ad5f-e13cdd67ae68",
+   "created_time": "2026-11-30T06:53:00.000Z",
+   "last_edited_time": "2026-12-01T05:23:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3d4e17b6-8482-81db-83e8-00272b3a57ee"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3d4e17b6-8482-81db-83e8-00272b3a57ee"
+   },
+   "cover": null,
+   "icon": null,
+   "parent": {
+    "type": "data_source_id",
+    "data_source_id": "c98e17b6-8482-820e-9f34-072fdef5db94",
+    "database_id": "3f4e17b6-8482-800b-8a23-d01f8c3aa6b9"
+   },
+   "in_trash": false,
+   "is_archived": false,
+   "is_locked": false,
+   "properties": {
+    "Current Status": {
+     "id": "%3AD%3AE",
+     "type": "rollup",
+     "rollup": {
+      "type": "array",
+      "array": [
+       {
+        "type": "status",
+        "status": {
+         "id": "ICib",
+         "name": "Testing",
+         "color": "pink"
+        }
+       }
+      ],
+      "function": "show_original"
+     }
+    },
+    "Investigate": {
+     "id": "%3C%7Dg%7B",
+     "type": "number",
+     "number": 0
+    },
+    "Ready For Dev": {
+     "id": "%40MjZ",
+     "type": "number",
+     "number": 0
+    },
+    "Release": {
+     "id": "BUfx",
+     "type": "rollup",
+     "rollup": {
+      "type": "array",
+      "array": [
+       {
+        "type": "multi_select",
+        "multi_select": []
+       }
+      ],
+      "function": "show_original"
+     }
+    },
+    "Documentation": {
+     "id": "C%5B%3AS",
+     "type": "rollup",
+     "rollup": {
+      "type": "array",
+      "array": [
+       {
+        "type": "title",
+        "title": [
+         {
+          "type": "text",
+          "text": {
+           "content": "Исправление валюты расчёта в ",
+           "link": null
+          },
+          "annotations": {
+           "bold": false,
+           "italic": true,
+           "strikethrough": false,
+           "underline": false,
+           "code": false,
+           "color": "default"
+          },
+          "plain_text": "Исправление валюты расчёта в ",
+          "href": null
+         },
+         {
+          "type": "text",
+          "text": {
+           "content": " “Отчет по продажам и наценке”",
+           "link": null
+          },
+          "annotations": {
+           "bold": false,
+           "italic": false,
+           "strikethrough": false,
+           "underline": false,
+           "code": false,
+           "color": "default"
+          },
+          "plain_text": " “Отчет по продажам и наценке”",
+          "href": null
+         },
+         {
+          "type": "text",
+          "text": {
+           "content": " для ДКП и реализации в иностранной валюте",
+           "link": null
+          },
+          "annotations": {
+           "bold": false,
+           "italic": true,
+           "strikethrough": false,
+           "underline": false,
+           "code": false,
+           "color": "default"
+          },
+          "plain_text": " для ДКП и реализации в иностранной валюте",
+          "href": null
+         }
+        ]
+       }
+      ],
+      "function": "show_original"
+     }
+    },
+    "Code Review": {
+     "id": "L%5DLc",
+     "type": "number",
+     "number": 0
+    },
+    "Tech Solution": {
+     "id": "Ofy%60",
+     "type": "number",
+     "number": 0
+    },
+    "Collected Status": {
+     "id": "OsUJ",
+     "type": "rich_text",
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "Development",
+        "link": null
+       },
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       },
+       "plain_text": "Development",
+       "href": null
+      }
+     ]
+    },
+    "Status since": {
+     "id": "QgrY",
+     "type": "date",
+     "date": {
+      "start": "2026-12-01T05:20:00.000+00:00",
+      "end": null,
+      "time_zone": null
+     }
+    },
+    "Ready For QA": {
+     "id": "SY%3D%5C",
+     "type": "number",
+     "number": 0
+    },
+    "Segments": {
+     "id": "W%3DMs",
+     "type": "rich_text",
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "[{\"s\":\"Analysis/Design\",\"from\":\"2026-11-30T06:53:00.000Z\",\"to\":\"2026-11-30T07:01:00.000Z\"},{\"s\":\"Testing\",\"from\":\"2026-11-30T07:01:00.000Z\",\"to\":\"2026-12-01T05:20:00.000Z\"}]",
+        "link": null
+       },
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       },
+       "plain_text": "[{\"s\":\"Analysis/Design\",\"from\":\"2026-11-30T06:53:00.000Z\",\"to\":\"2026-11-30T07:01:00.000Z\"},{\"s\":\"Testing\",\"from\":\"2026-11-30T07:01:00.000Z\",\"to\":\"2026-12-01T05:20:00.000Z\"}]",
+       "href": null
+      }
+     ]
+    },
+    "ID": {
+     "id": "WzeW",
+     "type": "rollup",
+     "rollup": {
+      "type": "array",
+      "array": [
+       {
+        "type": "unique_id",
+        "unique_id": {
+         "prefix": "APS-1C",
+         "number": 494
+        }
+       }
+      ],
+      "function": "show_original"
+     }
+    },
+    "Analysis/Design": {
+     "id": "%5B%3A%3Em",
+     "type": "number",
+     "number": 0.005555555555555556
+    },
+    "Ready For Release": {
+     "id": "%5CpS_",
+     "type": "number",
+     "number": 0
+    },
+    "Done at": {
+     "id": "%5C%7BQZ",
+     "type": "date",
+     "date": null
+    },
+    "Total dwell": {
+     "id": "%5E%7BTj",
+     "type": "formula",
+     "formula": {
+      "type": "number",
+      "number": 0.9
+     }
+    },
+    "Merged": {
+     "id": "dTXX",
+     "type": "number",
+     "number": 0
+    },
+    "ETA": {
+     "id": "djm~",
+     "type": "number",
+     "number": 0
+    },
+    "Task": {
+     "id": "g%5Crq",
+     "type": "relation",
+     "relation": [
+      {
+       "id": "428e17b6-8482-803f-acdb-f99415bc88cd"
+      }
+     ],
+     "has_more": false
+    },
+    "Product Review": {
+     "id": "is%5DQ",
+     "type": "number",
+     "number": 0
+    },
+    "Failed": {
+     "id": "liiX",
+     "type": "number",
+     "number": 0
+    },
+    "DEV": {
+     "id": "oDjM",
+     "type": "rollup",
+     "rollup": {
+      "type": "array",
+      "array": [
+       {
+        "type": "select",
+        "select": {
+         "id": "eafc859f-98c0-4cf7-9035-ac1e9b672c4b",
+         "name": "Владимир Чернявский",
+         "color": "yellow"
+        }
+       }
+      ],
+      "function": "show_original"
+     }
+    },
+    "ID 1": {
+     "id": "rf%60%40",
+     "type": "unique_id",
+     "unique_id": {
+      "prefix": null,
+      "number": 383
+     }
+    },
+    "Development": {
+     "id": "t%3Ctf",
+     "type": "number",
+     "number": 0
+    },
+    "New": {
+     "id": "vxtn",
+     "type": "number",
+     "number": 0
+    },
+    "Testing": {
+     "id": "zSDh",
+     "type": "number",
+     "number": 0.9298611111111111
+    },
+    "Name": {
+     "id": "title",
+     "type": "title",
+     "title": [
+      {
+       "type": "text",
+       "text": {
+        "content": "Sprint: Исправление валюты расчёта в  “Отчет по продажам и наценке” для ДКП и реализации в иностранной валюте [428e17b6-8482-803f-acdb-f99415bc88cd]",
+        "link": null
+       },
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       },
+       "plain_text": "Sprint: Исправление валюты расчёта в  “Отчет по продажам и наценке” для ДКП и реализации в иностранной валюте [428e17b6-8482-803f-acdb-f99415bc88cd]",
+       "href": null
+      }
+     ]
+    }
+   },
+   "url": "https://app.notion.com/p/Sprint--428e17b6848281edad5fe13cdd67ae68",
+   "public_url": null
+  },
+  380
+ ],
+ "last_title": "Sprint №16344(46885434755) 02.12.2026 15:55:03",
+ "last_at": "2026-12-02T15:55:03.773329+03:00",
  "last_created": 0,
- "last_updated": 0,
+ "last_updated": 1,
  "last_failed": 0,
- "last_skipped": 380,
- "last_duration_s": 2.2,
+ "last_skipped": 379,
+ "last_duration_s": 2.9,
  "last_archived_empty": 0,
  "last_archived_dup": 0,
  "last_archived_unlinked": 0,
  "last_unknown_statuses": [],
  "a19_conflicts": 0,
  "mode": "incremental",
- "snapshot_generated_at": "2026-12-02T12:28:45Z",
+ "snapshot_generated_at": "2026-12-02T12:55:00Z",
  "resumed": false,
  "resume_skipped": 0,
- "runs_total": 11723,
- "runs_ok": 11570,
+ "runs_total": 11724,
+ "runs_ok": 11571,
  "runs_error": 0,
  "created_total": 111,
- "updated_total": 218,
- "skipped_total": 3912454,
+ "updated_total": 219,
+ "skipped_total": 3912833,
  "failed_total": 0,
- "last_ok_at": "2026-12-02T12:28:49.000Z"
+ "last_ok_at": "2026-12-02T12:55:06.000Z"
 }
