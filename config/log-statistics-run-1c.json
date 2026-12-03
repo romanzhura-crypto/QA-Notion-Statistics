@@ -1,28 +1,368 @@
 {
- "last_run": 16617,
- "last_job": "47102447381",
- "last_title": "Sprint №16615(47102447381) 03.12.2026 15:09:07",
- "last_at": "2026-12-03T15:18:25.011614+03:00",
+ "last_run": 16618,
+ "last_job": [
+  {
+   "id": "42be17b6-8482-808e-9b98-d44e6639dc06",
+   "tid": "APS-1C-508",
+   "u": "https://app.notion.com/p/42be17b68482808e9b98d44e6639dc06",
+   "r": [],
+   "p": "1C",
+   "d": "Владимир Чернявский",
+   "s": "Testing",
+   "e": null,
+   "t": null,
+   "n": "Изменение спецификации в ДКП: переименование и добавление поля о цвете",
+   "n_full": "Изменение спецификации в ДКП: переименование и добавление поля о цвете",
+   "start": "2026-12-03T14:09:00.000+03:00",
+   "created": "2026-12-03T11:09:00.000Z",
+   "edited": "2026-12-03T12:22:00.000Z",
+   "history": [
+    {
+     "s": "Analysis/Design",
+     "days": 0.001388888888888889,
+     "from": "2026-12-03T11:13:00.000Z",
+     "to": "2026-12-03T11:15:00.000Z"
+    },
+    {
+     "s": "Ready For Dev",
+     "days": 0.04722222222222222,
+     "from": "2026-12-03T11:15:00.000Z",
+     "to": null
+    }
+   ]
+  },
+  null,
+  "42be17b6-8482-81fa-b1d2-f1a17ca9151d",
+  {
+   "object": "page",
+   "id": "42be17b6-8482-81fa-b1d2-f1a17ca9151d",
+   "created_time": "2026-12-03T11:13:00.000Z",
+   "last_edited_time": "2026-12-03T11:18:00.000Z",
+   "created_by": {
+    "object": "user",
+    "id": "3d4e17b6-8482-81db-83e8-00272b3a57ee"
+   },
+   "last_edited_by": {
+    "object": "user",
+    "id": "3d4e17b6-8482-81db-83e8-00272b3a57ee"
+   },
+   "cover": null,
+   "icon": null,
+   "parent": {
+    "type": "data_source_id",
+    "data_source_id": "c98e17b6-8482-820e-9f34-072fdef5db94",
+    "database_id": "3f4e17b6-8482-800b-8a23-d01f8c3aa6b9"
+   },
+   "in_trash": false,
+   "is_archived": false,
+   "is_locked": false,
+   "properties": {
+    "Current Status": {
+     "id": "%3AD%3AE",
+     "type": "rollup",
+     "rollup": {
+      "type": "array",
+      "array": [
+       {
+        "type": "status",
+        "status": {
+         "id": "ICib",
+         "name": "Testing",
+         "color": "pink"
+        }
+       }
+      ],
+      "function": "show_original"
+     }
+    },
+    "Investigate": {
+     "id": "%3C%7Dg%7B",
+     "type": "number",
+     "number": 0
+    },
+    "Ready For Dev": {
+     "id": "%40MjZ",
+     "type": "number",
+     "number": 0
+    },
+    "Release": {
+     "id": "BUfx",
+     "type": "rollup",
+     "rollup": {
+      "type": "array",
+      "array": [
+       {
+        "type": "multi_select",
+        "multi_select": []
+       }
+      ],
+      "function": "show_original"
+     }
+    },
+    "Documentation": {
+     "id": "C%5B%3AS",
+     "type": "rollup",
+     "rollup": {
+      "type": "array",
+      "array": [
+       {
+        "type": "title",
+        "title": [
+         {
+          "type": "text",
+          "text": {
+           "content": "Изменение спецификации в ДКП: переименование и добавление поля о цвете",
+           "link": null
+          },
+          "annotations": {
+           "bold": false,
+           "italic": true,
+           "strikethrough": false,
+           "underline": false,
+           "code": false,
+           "color": "default"
+          },
+          "plain_text": "Изменение спецификации в ДКП: переименование и добавление поля о цвете",
+          "href": null
+         }
+        ]
+       }
+      ],
+      "function": "show_original"
+     }
+    },
+    "Code Review": {
+     "id": "L%5DLc",
+     "type": "number",
+     "number": 0
+    },
+    "Tech Solution": {
+     "id": "Ofy%60",
+     "type": "number",
+     "number": 0
+    },
+    "Collected Status": {
+     "id": "OsUJ",
+     "type": "rich_text",
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "Ready For Dev",
+        "link": null
+       },
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       },
+       "plain_text": "Ready For Dev",
+       "href": null
+      }
+     ]
+    },
+    "Status since": {
+     "id": "QgrY",
+     "type": "date",
+     "date": {
+      "start": "2026-12-03T11:15:00.000+00:00",
+      "end": null,
+      "time_zone": null
+     }
+    },
+    "Ready For QA": {
+     "id": "SY%3D%5C",
+     "type": "number",
+     "number": 0
+    },
+    "Segments": {
+     "id": "W%3DMs",
+     "type": "rich_text",
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "[{\"s\":\"Analysis/Design\",\"from\":\"2026-12-03T11:13:00.000Z\",\"to\":\"2026-12-03T11:15:00.000Z\"}]",
+        "link": null
+       },
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       },
+       "plain_text": "[{\"s\":\"Analysis/Design\",\"from\":\"2026-12-03T11:13:00.000Z\",\"to\":\"2026-12-03T11:15:00.000Z\"}]",
+       "href": null
+      }
+     ]
+    },
+    "ID": {
+     "id": "WzeW",
+     "type": "rollup",
+     "rollup": {
+      "type": "array",
+      "array": [
+       {
+        "type": "unique_id",
+        "unique_id": {
+         "prefix": "APS-1C",
+         "number": 508
+        }
+       }
+      ],
+      "function": "show_original"
+     }
+    },
+    "Analysis/Design": {
+     "id": "%5B%3A%3Em",
+     "type": "number",
+     "number": 0.001388888888888889
+    },
+    "Ready For Release": {
+     "id": "%5CpS_",
+     "type": "number",
+     "number": 0
+    },
+    "Done at": {
+     "id": "%5C%7BQZ",
+     "type": "date",
+     "date": null
+    },
+    "Total dwell": {
+     "id": "%5E%7BTj",
+     "type": "formula",
+     "formula": {
+      "type": "number",
+      "number": 0
+     }
+    },
+    "Merged": {
+     "id": "dTXX",
+     "type": "number",
+     "number": 0
+    },
+    "ETA": {
+     "id": "djm~",
+     "type": "number",
+     "number": 0
+    },
+    "Task": {
+     "id": "g%5Crq",
+     "type": "relation",
+     "relation": [
+      {
+       "id": "42be17b6-8482-808e-9b98-d44e6639dc06"
+      }
+     ],
+     "has_more": false
+    },
+    "Product Review": {
+     "id": "is%5DQ",
+     "type": "number",
+     "number": 0
+    },
+    "Failed": {
+     "id": "liiX",
+     "type": "number",
+     "number": 0
+    },
+    "DEV": {
+     "id": "oDjM",
+     "type": "rollup",
+     "rollup": {
+      "type": "array",
+      "array": [
+       {
+        "type": "select",
+        "select": {
+         "id": "eafc859f-98c0-4cf7-9035-ac1e9b672c4b",
+         "name": "Владимир Чернявский",
+         "color": "yellow"
+        }
+       }
+      ],
+      "function": "show_original"
+     }
+    },
+    "ID 1": {
+     "id": "rf%60%40",
+     "type": "unique_id",
+     "unique_id": {
+      "prefix": null,
+      "number": 395
+     }
+    },
+    "Development": {
+     "id": "t%3Ctf",
+     "type": "number",
+     "number": 0
+    },
+    "New": {
+     "id": "vxtn",
+     "type": "number",
+     "number": 0
+    },
+    "Testing": {
+     "id": "zSDh",
+     "type": "number",
+     "number": 0
+    },
+    "Name": {
+     "id": "title",
+     "type": "title",
+     "title": [
+      {
+       "type": "text",
+       "text": {
+        "content": "Sprint: Изменение спецификации в ДКП: переименование и добавление поля о цвете [42be17b6-8482-808e-9b98-d44e6639dc06]",
+        "link": null
+       },
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       },
+       "plain_text": "Sprint: Изменение спецификации в ДКП: переименование и добавление поля о цвете [42be17b6-8482-808e-9b98-d44e6639dc06]",
+       "href": null
+      }
+     ]
+    }
+   },
+   "url": "https://app.notion.com/p/Sprint-42be17b6-8482-808e-9-42be17b6848281fab1d2f1a17ca9151d",
+   "public_url": null
+  },
+  384
+ ],
+ "last_title": "Sprint №16618(47104903975) 03.12.2026 15:23:17",
+ "last_at": "2026-12-03T15:23:17.975757+03:00",
  "last_created": 0,
- "last_updated": 0,
+ "last_updated": 1,
  "last_failed": 0,
- "last_skipped": 384,
- "last_duration_s": 2.2,
+ "last_skipped": 383,
+ "last_duration_s": 3.2,
  "last_archived_empty": 0,
  "last_archived_dup": 0,
  "last_archived_unlinked": 0,
  "last_unknown_statuses": [],
  "a19_conflicts": 0,
  "mode": "incremental",
- "snapshot_generated_at": "2026-12-03T12:18:22Z",
+ "snapshot_generated_at": "2026-12-03T12:23:15Z",
  "resumed": false,
  "resume_skipped": 0,
- "runs_total": 11972,
- "runs_ok": 11808,
+ "runs_total": 11973,
+ "runs_ok": 11809,
  "runs_error": 0,
  "created_total": 117,
- "updated_total": 237,
- "skipped_total": 4007346,
+ "updated_total": 238,
+ "skipped_total": 4007729,
  "failed_total": 0,
- "last_ok_at": "2026-12-03T12:18:27.000Z"
+ "last_ok_at": "2026-12-03T12:23:21.000Z"
 }
