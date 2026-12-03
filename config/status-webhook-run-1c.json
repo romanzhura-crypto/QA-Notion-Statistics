@@ -2,7 +2,7 @@
  "events_total": 8228,
  "events_processed": 0,
  "events_noop": 1223,
- "events_skipped": 7039,
+ "events_skipped": 7040,
  "events_error": 0,
  "events_ping": 1223,
  "last_event_at": null,
