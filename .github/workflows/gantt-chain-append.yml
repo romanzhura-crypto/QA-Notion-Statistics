@@ -1,0 +1,36 @@
+# Board #947 (Gantt-append v1, variant A): авто-подстановка новой задачи в конец
+# цепочки DEV на ганте. Запуск: workflow_dispatch (CF worker /gantt-chain из
+# database automation Notion) или вручную с input page_id.
+# Логика: backend/gantt-chain-append.py (политика Gantt-append v1).
+name: Gantt Chain Append
+
+on:
+  workflow_dispatch:
+    inputs:
+      page_id:
+        description: "Notion page id to place on the gantt chain"
+        required: true
+        type: string
+      source:
+        description: "dispatch source (automation/manual)"
+        required: false
+        default: "manual"
+        type: string
+
+jobs:
+  append:
+    runs-on: ubuntu-latest
+    env:
+      NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
+      GANTT_DS_ID: ${{ vars.GANTT_DS_ID || '8ade17b6-8482-825d-9d87-8789ccdd1242' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Chain append
+        run: |
+          python3 - <<'PY'
+          import json, os
+          os.makedirs("config", exist_ok=True)
+          json.dump({"token": os.environ["NOTION_TOKEN"]}, open("config/notion.json", "w"))
+          PY
+          python3 backend/gantt-chain-append.py --page "${{ inputs.page_id }}"

@@ -174,6 +174,39 @@ async function handleScheduled(env) {
   console.log("ping dispatched", ts);
 }
 
+async function handleGantt(env, request, raw) {
+  // Board #947 (Gantt-append v1, variant A): database automation "Page added"
+  // -> Send webhook -> here -> workflow_dispatch gantt-chain-append.yml with the
+  // page id. Auth: custom header (Send webhook supports custom headers; no HMAC).
+  // Secrets: GH_PAT + GANTT_TOKEN (header x-gantt-token).
+  const token = env.GANTT_TOKEN || "";
+  const got = request.headers.get("x-gantt-token") || "";
+  if (!token || got !== token) return json({ ok: false, error: "unauthorized" }, 401);
+  const owner = env.GH_OWNER || "romanzhura-crypto";
+  const repo = env.GH_REPO || "QA-Notion-Statistics";
+  const wf = encodeURIComponent(env.GANTT_WORKFLOW || "gantt-chain-append.yml");
+  // Page id extraction: payload format of Send webhook is not documented — accept
+  // page_id / id / page.id / URL, else first 32-hex in the raw body (handler re-derives).
+  const hex = (s) => String(s || "").replace(/-/g, "");
+  const m = hex(raw).match(/([0-9a-fA-F]{32})/);
+  let pageId = null;
+  try {
+    const body = JSON.parse(raw);
+    const direct = body.page_id || body.id || (body.page && body.page.id);
+    if (direct && /^[0-9a-fA-F-]{32,36}$/.test(String(direct))) pageId = hex(direct).toLowerCase();
+  } catch { /* non-JSON body: fall back to regex */ }
+  if (!pageId && m) pageId = m[1].toLowerCase();
+  if (!pageId) return json({ ok: false, error: "no page id in payload" }, 400);
+  const disp = await ghApi(env, "POST", `/repos/${owner}/${repo}/actions/workflows/${wf}/dispatches`, {
+    ref: "main", inputs: { page_id: pageId, source: "automation" },
+  });
+  if (disp.status !== 204) {
+    console.error("gantt dispatch failed", disp.status, JSON.stringify(disp.data));
+    return json({ ok: false, error: "dispatch failed" }, 502);
+  }
+  return json({ ok: true, forwarded: true, page_id: pageId }, 202);
+}
+
 export default {
   async fetch(request, env) {
     if (request.method === "OPTIONS") return new Response(null, { headers: CORS });
@@ -185,6 +218,10 @@ export default {
     if (url.pathname === "/sync-notion") {
       if (request.method !== "GET" && request.method !== "POST") return json({ ok: false, error: "GET/POST only" }, 405);
       return handleSync(env, request, request.method === "POST" ? await request.text() : null);
+    }
+    if (url.pathname === "/gantt-chain") {
+      if (request.method !== "POST") return json({ ok: false, error: "POST only" }, 405);
+      return handleGantt(env, request, await request.text());
     }
     return json({ ok: false, error: "unknown route" }, 404);
   },
