@@ -11,8 +11,13 @@ on:
         description: "Notion page id to place on the gantt chain"
         required: true
         type: string
+      ds_id:
+        description: "data source id (Plan B webhook routing; default GANTT_DS_ID var)"
+        required: false
+        default: ""
+        type: string
       source:
-        description: "dispatch source (automation/manual)"
+        description: "dispatch source (webhook/manual)"
         required: false
         default: "manual"
         type: string
@@ -29,7 +34,8 @@ jobs:
     if: ${{ github.event_name == 'workflow_dispatch' || vars.GANTT_RESCAN_ENABLED == 'true' }}
     env:
       NOTION_TOKEN: ${{ secrets.NOTION_TOKEN }}
-      GANTT_DS_ID: ${{ vars.GANTT_DS_ID || '8ade17b6-8482-825d-9d87-8789ccdd1242' }}
+      # Plan B: worker передаёт ds_id события; fallback = repo-var, затем тестовая.
+      GANTT_DS_ID: ${{ inputs.ds_id || vars.GANTT_DS_ID || '8ade17b6-8482-825d-9d87-8789ccdd1242' }}
     steps:
       - uses: actions/checkout@v4
 

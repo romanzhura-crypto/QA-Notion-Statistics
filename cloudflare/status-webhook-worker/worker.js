@@ -86,6 +86,35 @@ async function handleNotion(env, raw, request) {
     || "";
   const target = String(dsid).toLowerCase() === DSID_1C.toLowerCase() ? "1c" : "sprint";
 
+  // 2c) Gantt chain append (board #947, Plan B: integration webhooks, no UI
+  //     automation). Events page.created / page.properties_updated whose parent
+  //     data source is in GANTT_DS_IDS -> dispatch gantt-chain-append.yml with the
+  //     page id + data source id. Dual dispatch: the status-webhook route above
+  //     stays untouched. Our own PATCH re-fires properties_updated -> the script
+  //     is idempotent (SKIP), so the echo run is a cheap no-op.
+  const evType = String(body.type || "");
+  const pageEnt = (body.entity && body.entity.type === "page") ? body.entity.id : null;
+  const parent = (body.data && body.data.parent) || {};
+  const parentDs = String(parent.data_source_id || parent.id || "").replace(/-/g, "").toLowerCase();
+  const ganttDs = String(env.GANTT_DS_IDS || "").toLowerCase().split(",")
+    .map(s => s.trim().replace(/-/g, "")).filter(Boolean);
+  if (pageEnt && parentDs && ganttDs.includes(parentDs)
+      && (evType === "page.created" || evType === "page.properties_updated")) {
+    const gdisp = await ghApi(env, "POST", `/repos/${env.GH_OWNER || "romanzhura-crypto"}/${env.GH_REPO || "QA-Notion-Statistics"}/actions/workflows/${encodeURIComponent(env.GANTT_WORKFLOW || "gantt-chain-append.yml")}/dispatches`, {
+      ref: "main",
+      inputs: {
+        page_id: String(pageEnt).replace(/-/g, "").toLowerCase(),
+        ds_id: parent.data_source_id || parent.id,
+        source: "webhook/" + evType,
+      },
+    });
+    if (gdisp.status !== 204) {
+      console.error("gantt dispatch failed", gdisp.status, JSON.stringify(gdisp.data));
+    } else {
+      console.log("gantt dispatch", evType, pageEnt);
+    }
+  }
+
   // 3) Forward to GitHub Actions. Payload carries only ids/timestamps — the
   //    handler fetches fresh state from Notion (webhook payload has no values).
   const dispatched = await ghApi(env, "POST", `/repos/${env.GH_OWNER || "romanzhura-crypto"}/${env.GH_REPO || "QA-Notion-Statistics"}/dispatches`, {
