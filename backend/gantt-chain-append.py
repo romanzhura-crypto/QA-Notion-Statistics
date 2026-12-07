@@ -87,6 +87,12 @@ def release_monday(release_names):
 
 
 def prop_date(props, name):
+    s = prop_dt(props, name)
+    return dt.date.fromisoformat(s[:10]) if s else None
+
+
+def prop_dt(props, name):
+    """Полный ISO timestamp (с учётом tz) для сравнения End date с точностью до минуты."""
     raw = props.get(name) or {}
     if raw.get("type") == "formula":
         f = raw.get("formula") or {}
@@ -94,7 +100,9 @@ def prop_date(props, name):
     else:
         v = raw.get("date") or {}
     s = v.get("start")
-    return dt.date.fromisoformat(s[:10]) if s else None
+    if not s:
+        return None
+    return s
 
 
 def prop_title(props, name="Documentation"):
@@ -114,9 +122,15 @@ def prop_relations(props, name):
     return [r["id"] for r in (props.get(name) or {}).get("relation") or []]
 
 
+def _dt_key(s):
+    """ISO-строка -> aware datetime в UTC для сравнения (даты без tz = UTC)."""
+    d = dt.datetime.fromisoformat(s.replace("Z", "+00:00"))
+    return d if d.tzinfo else d.replace(tzinfo=dt.timezone.utc)
+
+
 def find_anchor(token, ds_id, dev_name, exclude_id):
-    """Задача DEV с максимальным End date (даты заполнены). Любая, не только текущий релиз."""
-    best = None  # (end_date, page_id, title)
+    """Задача DEV с максимальным End date (полный timestamp, даты заполнены). Любая, не только текущий релиз."""
+    best = None  # (end_key_dt, end_iso, page_id, title)
     cursor = None
     while True:
         body = {
@@ -131,11 +145,12 @@ def find_anchor(token, ds_id, dev_name, exclude_id):
                 continue
             props = p["properties"]
             start = prop_date(props, "Start date")
-            end = prop_date(props, "End date")  # formula -> date
-            if not start or not end:
+            end_iso = prop_dt(props, "End date")  # formula -> date
+            if not start or not end_iso:
                 continue
-            if best is None or end > best[0] or (end == best[0] and p["id"] > best[1]):
-                best = (end, p["id"], prop_title(props))
+            key = _dt_key(end_iso)
+            if best is None or key > best[0] or (key == best[0] and p["id"] > best[2]):
+                best = (key, end_iso, p["id"], prop_title(props))
         if not res.get("has_more"):
             break
         cursor = res.get("next_cursor")
@@ -224,9 +239,9 @@ def process_page(token, ds_id, page_id, dry):
     if blocked:
         prev = api("GET", f"/pages/{blocked[0]}", None, token)
         pprops = prev["properties"]
-        pend = prop_date(pprops, "End date")
-        if pend:
-            anchor = (pend, blocked[0], prop_title(pprops))
+        pend_iso = prop_dt(pprops, "End date")
+        if pend_iso:
+            anchor = (pend_iso, blocked[0], prop_title(pprops))
             anchor_kind = "blocked_by"
         res["blocked_by"] = blocked[0]
     else:
@@ -235,7 +250,7 @@ def process_page(token, ds_id, page_id, dry):
 
     patch = {}
     notes = []
-    candidate = weekend_skip(anchor[0]) if anchor else None  # End = экскл. граница -> первый свободный день
+    candidate = weekend_skip(dt.date.fromisoformat(anchor[0][:10])) if anchor else None  # End = экскл. граница -> первый свободный день
     clamped = today_ws
     if candidate and candidate > clamped:
         clamped = candidate
@@ -247,11 +262,11 @@ def process_page(token, ds_id, page_id, dry):
         notes.append(f"start_outside_release_week (release {releases}, start {clamped})")
 
     if not blocked and anchor:
-        patch["Blocked by"] = {"relation": [{"id": anchor[1]}]}
-        res["blocked_by"] = anchor[1]
+        patch["Blocked by"] = {"relation": [{"id": anchor[2]}]}
+        res["blocked_by"] = anchor[2]
         res["anchor_kind"] = anchor_kind
-        res["anchor_title"] = anchor[2]
-        res["anchor_end"] = anchor[0].isoformat()
+        res["anchor_title"] = anchor[3]
+        res["anchor_end"] = anchor[1]
 
     res["patch"] = patch
     if dry:
