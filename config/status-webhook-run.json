@@ -1,10 +1,10 @@
 {
- "events_total": 9270,
+ "events_total": 9271,
  "events_processed": 1405,
- "events_noop": 3878,
+ "events_noop": 3879,
  "events_skipped": 4471,
  "events_error": 0,
  "events_ping": 1366,
  "last_event_at": "2026-12-09T08:38:32.000Z",
- "last_delivery_at": "2026-12-09T08:39:16.000Z"
+ "last_delivery_at": "2026-12-09T08:39:39.000Z"
 }
