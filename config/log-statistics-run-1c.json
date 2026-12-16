@@ -1,37 +1,35 @@
 {
- "last_run": 20268,
+ "last_run": 20269,
  "last_job": [
   {
-   "id": "41ee17b6-8482-8126-8455-d95d5c77eda7",
-   "tid": "APS-1C-531",
-   "u": "https://app.notion.com/p/41ee17b6848281268455d95d5c77eda7",
-   "r": [
-    "51.2026"
-   ],
+   "id": "430e17b6-8482-819d-ba4f-d74e27d78d5f",
+   "tid": "APS-1C-530",
+   "u": "https://app.notion.com/p/430e17b68482819dba4fd74e27d78d5f",
+   "r": [],
    "p": "1C",
    "d": "Юлия NWP",
    "s": "Done",
-   "e": null,
+   "e": 1.0,
    "t": 1.0,
-   "n": "не верное списание партий шин в зн",
-   "n_full": "не верное списание партий шин в зн",
-   "start": "2026-11-20",
-   "created": "2026-11-20T14:48:00.000Z",
-   "edited": "2026-12-16T07:27:00.000Z",
+   "n": "доработка процесса подтверждения эл накладных",
+   "n_full": "доработка процесса подтверждения эл накладных",
+   "start": "2026-12-16",
+   "created": "2026-12-08T06:40:00.000Z",
+   "edited": "2026-12-16T07:29:00.000Z",
    "history": [
     {
      "s": "Ready For Dev",
-     "days": 0.006944444444444444,
+     "days": 0.010416666666666666,
      "from": "2026-12-16T07:18:00.000Z",
      "to": null
     }
    ]
   },
   null,
-  "438e17b6-8482-8123-8e62-c4f47faef7ac",
+  "438e17b6-8482-8168-abac-c9cf435d4501",
   {
    "object": "page",
-   "id": "438e17b6-8482-8123-8e62-c4f47faef7ac",
+   "id": "438e17b6-8482-8168-abac-c9cf435d4501",
    "created_time": "2026-12-16T07:18:00.000Z",
    "last_edited_time": "2026-12-16T07:18:00.000Z",
    "created_by": {
@@ -89,13 +87,7 @@
       "array": [
        {
         "type": "multi_select",
-        "multi_select": [
-         {
-          "id": "462e7801-c716-40a3-920e-5b6adcc129b4",
-          "name": "51.2026",
-          "color": "blue"
-         }
-        ]
+        "multi_select": []
        }
       ],
       "function": "show_original"
@@ -113,7 +105,7 @@
          {
           "type": "text",
           "text": {
-           "content": "не верное списание партий шин в зн",
+           "content": "доработка процесса подтверждения эл накладных",
            "link": null
           },
           "annotations": {
@@ -124,7 +116,7 @@
            "code": false,
            "color": "default"
           },
-          "plain_text": "не верное списание партий шин в зн",
+          "plain_text": "доработка процесса подтверждения эл накладных",
           "href": null
          }
         ]
@@ -195,7 +187,7 @@
         "type": "unique_id",
         "unique_id": {
          "prefix": "APS-1C",
-         "number": 531
+         "number": 530
         }
        }
       ],
@@ -240,7 +232,7 @@
      "type": "relation",
      "relation": [
       {
-       "id": "41ee17b6-8482-8126-8455-d95d5c77eda7"
+       "id": "430e17b6-8482-819d-ba4f-d74e27d78d5f"
       }
      ],
      "has_more": false
@@ -278,7 +270,7 @@
      "type": "unique_id",
      "unique_id": {
       "prefix": null,
-      "number": 418
+      "number": 417
      }
     },
     "Development": {
@@ -303,7 +295,7 @@
       {
        "type": "text",
        "text": {
-        "content": "Sprint: не верное списание партий шин в зн [41ee17b6-8482-8126-8455-d95d5c77eda7]",
+        "content": "Sprint: доработка процесса подтверждения эл накладных [430e17b6-8482-819d-ba4f-d74e27d78d5f]",
         "link": null
        },
        "annotations": {
@@ -314,19 +306,19 @@
         "code": false,
         "color": "default"
        },
-       "plain_text": "Sprint: не верное списание партий шин в зн [41ee17b6-8482-8126-8455-d95d5c77eda7]",
+       "plain_text": "Sprint: доработка процесса подтверждения эл накладных [430e17b6-8482-819d-ba4f-d74e27d78d5f]",
        "href": null
       }
      ]
     }
    },
-   "url": "https://app.notion.com/p/Sprint-41ee17b6-8482-8126-8455-d95d5c77eda7-438e17b6848281238e62c4f47faef7ac",
+   "url": "https://app.notion.com/p/Sprint-430e17b6-8482-819d-ba4f-d74e27d78d5f-438e17b684828168abacc9cf435d4501",
    "public_url": null
   },
   397
  ],
- "last_title": "Sprint №20268(49743841891) 16.12.2026 10:28:19",
- "last_at": "2026-12-16T10:28:19.491092+03:00",
+ "last_title": "Sprint №20269(49744602584) 16.12.2026 10:33:29",
+ "last_at": "2026-12-16T10:33:29.169263+03:00",
  "last_created": 0,
  "last_updated": 1,
  "last_failed": 0,
@@ -338,15 +330,15 @@
  "last_unknown_statuses": [],
  "a19_conflicts": 0,
  "mode": "incremental",
- "snapshot_generated_at": "2026-12-16T07:28:17Z",
+ "snapshot_generated_at": "2026-12-16T07:33:26Z",
  "resumed": false,
  "resume_skipped": 0,
- "runs_total": 15488,
- "runs_ok": 15252,
+ "runs_total": 15489,
+ "runs_ok": 15253,
  "runs_error": 0,
  "created_total": 139,
- "updated_total": 270,
- "skipped_total": 5367974,
+ "updated_total": 271,
+ "skipped_total": 5368370,
  "failed_total": 0,
- "last_ok_at": "2026-12-16T07:28:22.000Z"
+ "last_ok_at": "2026-12-16T07:33:31.000Z"
 }
