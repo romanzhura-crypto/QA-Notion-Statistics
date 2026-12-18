@@ -1,42 +1,13 @@
 {
  "last_run": 20866,
- "last_job": [
-  {
-   "id": "43ae17b6-8482-80d4-88d3-e90b58bbe0fb",
-   "tid": "TASK-7501",
-   "u": "https://app.notion.com/p/43ae17b6848280d488d3e90b58bbe0fb",
-   "r": [],
-   "p": "Автопромсервис",
-   "d": "Степович Павел",
-   "s": "Ready For Dev",
-   "e": null,
-   "t": 0.0,
-   "n": "Продажи, тест-драйв: ошибка сохранения карточки тест-драйва: ",
-   "n_full": "Продажи, тест-драйв: ошибка сохранения карточки тест-драйва: ",
-   "start": "2026-12-18T12:17:00.000+03:00",
-   "created": "2026-12-18T09:17:00.000Z",
-   "edited": "2026-12-18T09:21:00.000Z",
-   "history": [
-    {
-     "s": "Ready For Dev",
-     "days": 0.0020833333333333333,
-     "from": "2026-12-18T09:25:00.000Z",
-     "to": null
-    }
-   ]
-  },
-  "Sprint: Продажи, тест-драйв: ошибка сохранения карточки тест-драйва: [43ae17b6-8482-80d4-88d3-e90b58bbe0fb]",
-  null,
-  null,
-  2034
- ],
- "last_title": "Sprint №20866(50266282798) 18.12.2026 12:28:28",
+ "last_job": "50262205698",
+ "last_title": "Sprint №20861(50262205698) 18.12.2026 12:02:54",
  "last_at": "2026-12-18T12:28:28.232230+03:00",
- "last_created": 1,
+ "last_created": 0,
  "last_updated": 0,
  "last_failed": 0,
- "last_skipped": 2033,
- "last_duration_s": 11.0,
+ "last_skipped": 2032,
+ "last_duration_s": 9.5,
  "last_archived_empty": 0,
  "last_archived_dup": 0,
  "last_archived_unlinked": 0,
@@ -47,7 +18,7 @@
  "resumed": false,
  "resume_skipped": 0,
  "runs_total": 16068,
- "runs_ok": 15828,
+ "runs_ok": 15827,
  "runs_error": 0,
  "created_total": 479,
  "updated_total": 112,
