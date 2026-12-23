@@ -1,37 +1,91 @@
 {
- "last_run": 22295,
+ "last_run": 22296,
  "last_job": [
   {
-   "id": "43fe17b6-8482-80a2-bf5f-c36a9cc02c41",
-   "tid": "TASK-7541",
-   "u": "https://app.notion.com/p/43fe17b6848280a2bf5fc36a9cc02c41",
+   "id": "43ee17b6-8482-802c-81fa-fdb0edc32915",
+   "tid": "TASK-7525",
+   "u": "https://app.notion.com/p/43ee17b68482802c81fafdb0edc32915",
    "r": [],
-   "p": "Автопромсервис",
-   "d": "Шабунин Игорь",
-   "s": "Ready For Dev",
+   "p": "autoservice",
+   "d": "Сергей Дехтеренок",
+   "s": "Failed",
    "e": null,
-   "t": 0.0,
-   "n": "Отгрузки на перемещение: вспомогательное перемещение для стоянок ГАИП",
-   "n_full": "Отгрузки на перемещение: вспомогательное перемещение для стоянок ГАИП",
-   "start": "2026-12-23T12:31:00.000+03:00",
-   "created": "2026-12-23T09:31:00.000Z",
-   "edited": "2026-12-23T10:14:00.000Z",
+   "t": 2.0,
+   "n": "Кузовной цех. Смещение списка статусов таблицы.",
+   "n_full": "Кузовной цех. Смещение списка статусов таблицы.",
+   "start": "2026-12-22T11:55:00.000+03:00",
+   "created": "2026-12-22T08:55:00.000Z",
+   "edited": "2026-12-23T10:18:00.000Z",
    "history": [
     {
-     "s": "New",
-     "days": 0.029166666666666667,
-     "from": "2026-12-23T09:32:00.000Z",
+     "s": "Unknown",
+     "days": 0.10208333333333333,
+     "from": "2026-12-22T08:59:00.000Z",
+     "to": "2026-12-22T11:25:39.000Z"
+    },
+    {
+     "s": "Analysis/Design",
+     "days": 0.1076388888888889,
+     "from": "2026-12-22T11:25:39.000Z",
+     "to": "2026-12-22T14:01:03.000Z"
+    },
+    {
+     "s": "Ready For Dev",
+     "days": 0.12013888888888889,
+     "from": "2026-12-22T14:01:03.000Z",
+     "to": "2026-12-22T16:54:03.000Z"
+    },
+    {
+     "s": "Development",
+     "days": 0.02013888888888889,
+     "from": "2026-12-22T16:54:03.000Z",
+     "to": "2026-12-22T17:23:25.000Z"
+    },
+    {
+     "s": "Ready For QA",
+     "days": 0.6083333333333333,
+     "from": "2026-12-22T17:23:25.000Z",
+     "to": "2026-12-23T07:59:49.000Z"
+    },
+    {
+     "s": "Testing",
+     "days": 0.011805555555555555,
+     "from": "2026-12-23T07:59:49.000Z",
+     "to": "2026-12-23T08:17:02.000Z"
+    },
+    {
+     "s": "Failed",
+     "days": 0.01597222222222222,
+     "from": "2026-12-23T08:17:02.000Z",
+     "to": "2026-12-23T08:39:37.000Z"
+    },
+    {
+     "s": "Development",
+     "days": 0.041666666666666664,
+     "from": "2026-12-23T08:39:37.000Z",
+     "to": "2026-12-23T09:39:43.000Z"
+    },
+    {
+     "s": "Ready For QA",
+     "days": 0.021527777777777778,
+     "from": "2026-12-23T09:39:43.000Z",
+     "to": "2026-12-23T10:10:54.000Z"
+    },
+    {
+     "s": "Testing",
+     "days": 0.00625,
+     "from": "2026-12-23T10:10:00.000Z",
      "to": null
     }
    ]
   },
   null,
-  "43fe17b6-8482-81a5-b597-eee60ce9e543",
+  "43ee17b6-8482-81b4-ac23-d12c1c690616",
   {
    "object": "page",
-   "id": "43fe17b6-8482-81a5-b597-eee60ce9e543",
-   "created_time": "2026-12-23T09:33:00.000Z",
-   "last_edited_time": "2026-12-23T09:33:00.000Z",
+   "id": "43ee17b6-8482-81b4-ac23-d12c1c690616",
+   "created_time": "2026-12-22T08:59:00.000Z",
+   "last_edited_time": "2026-12-23T10:11:00.000Z",
    "created_by": {
     "object": "user",
     "id": "3d4e17b6-8482-81db-83e8-00272b3a57ee"
@@ -59,7 +113,7 @@
     "Ready For Dev": {
      "id": "%40MjZ",
      "type": "number",
-     "number": 0
+     "number": 0.12013888888888889
     },
     "Code Review": {
      "id": "L%5DLc",
@@ -71,7 +125,7 @@
      "type": "relation",
      "relation": [
       {
-       "id": "43fe17b6-8482-80a2-bf5f-c36a9cc02c41"
+       "id": "43ee17b6-8482-802c-81fa-fdb0edc32915"
       }
      ],
      "has_more": false
@@ -85,9 +139,9 @@
        {
         "type": "status",
         "status": {
-         "id": "nyv~",
-         "name": "Ready For Dev",
-         "color": "blue"
+         "id": "?HwI",
+         "name": "Failed",
+         "color": "red"
         }
        }
       ],
@@ -106,7 +160,7 @@
       {
        "type": "text",
        "text": {
-        "content": "New",
+        "content": "Testing",
         "link": null
        },
        "annotations": {
@@ -117,7 +171,7 @@
         "code": false,
         "color": "default"
        },
-       "plain_text": "New",
+       "plain_text": "Testing",
        "href": null
       }
      ]
@@ -126,7 +180,7 @@
      "id": "QgrY",
      "type": "date",
      "date": {
-      "start": "2026-12-23T09:32:00.000+00:00",
+      "start": "2026-12-23T10:10:00.000+00:00",
       "end": null,
       "time_zone": null
      }
@@ -148,17 +202,35 @@
     "Ready For QA": {
      "id": "SY%3D%5C",
      "type": "number",
-     "number": 0
+     "number": 0.63125
     },
     "Segments": {
      "id": "W%3DMs",
      "type": "rich_text",
-     "rich_text": []
+     "rich_text": [
+      {
+       "type": "text",
+       "text": {
+        "content": "[{\"s\":\"Unknown\",\"from\":\"2026-12-22T08:59:00.000Z\",\"to\":\"2026-12-22T11:25:39.000Z\"},{\"s\":\"Analysis/Design\",\"from\":\"2026-12-22T11:25:39.000Z\",\"to\":\"2026-12-22T14:01:03.000Z\"},{\"s\":\"Ready For Dev\",\"from\":\"2026-12-22T14:01:03.000Z\",\"to\":\"2026-12-22T16:54:03.000Z\"},{\"s\":\"Development\",\"from\":\"2026-12-22T16:54:03.000Z\",\"to\":\"2026-12-22T17:23:25.000Z\"},{\"s\":\"Ready For QA\",\"from\":\"2026-12-22T17:23:25.000Z\",\"to\":\"2026-12-23T07:59:49.000Z\"},{\"s\":\"Testing\",\"from\":\"2026-12-23T07:59:49.000Z\",\"to\":\"2026-12-23T08:17:02.000Z\"},{\"s\":\"Failed\",\"from\":\"2026-12-23T08:17:02.000Z\",\"to\":\"2026-12-23T08:39:37.000Z\"},{\"s\":\"Development\",\"from\":\"2026-12-23T08:39:37.000Z\",\"to\":\"2026-12-23T09:39:43.000Z\"},{\"s\":\"Ready For QA\",\"from\":\"2026-12-23T09:39:43.000Z\",\"to\":\"2026-12-23T10:10:54.000Z\"}]",
+        "link": null
+       },
+       "annotations": {
+        "bold": false,
+        "italic": false,
+        "strikethrough": false,
+        "underline": false,
+        "code": false,
+        "color": "default"
+       },
+       "plain_text": "[{\"s\":\"Unknown\",\"from\":\"2026-12-22T08:59:00.000Z\",\"to\":\"2026-12-22T11:25:39.000Z\"},{\"s\":\"Analysis/Design\",\"from\":\"2026-12-22T11:25:39.000Z\",\"to\":\"2026-12-22T14:01:03.000Z\"},{\"s\":\"Ready For Dev\",\"from\":\"2026-12-22T14:01:03.000Z\",\"to\":\"2026-12-22T16:54:03.000Z\"},{\"s\":\"Development\",\"from\":\"2026-12-22T16:54:03.000Z\",\"to\":\"2026-12-22T17:23:25.000Z\"},{\"s\":\"Ready For QA\",\"from\":\"2026-12-22T17:23:25.000Z\",\"to\":\"2026-12-23T07:59:49.000Z\"},{\"s\":\"Testing\",\"from\":\"2026-12-23T07:59:49.000Z\",\"to\":\"2026-12-23T08:17:02.000Z\"},{\"s\":\"Failed\",\"from\":\"2026-12-23T08:17:02.000Z\",\"to\":\"2026-12-23T08:39:37.000Z\"},{\"s\":\"Development\",\"from\":\"2026-12-23T08:39:37.000Z\",\"to\":\"2026-12-23T09:39:43.000Z\"},{\"s\":\"Ready For QA\",\"from\":\"2026-12-23T09:39:43.000Z\",\"to\":\"2026-12-23T10:10:54.000Z\"}]",
+       "href": null
+      }
+     ]
     },
     "Analysis/Design": {
      "id": "%5B%3A%3Em",
      "type": "number",
-     "number": 0
+     "number": 0.10833333333333334
     },
     "Ready For Release": {
      "id": "%5CpS_",
@@ -175,7 +247,7 @@
      "type": "formula",
      "formula": {
       "type": "number",
-      "number": 0
+      "number": 1
      }
     },
     "Merged": {
@@ -196,14 +268,14 @@
     "Failed": {
      "id": "liiX",
      "type": "number",
-     "number": 0
+     "number": 0.01597222222222222
     },
     "ID 1": {
      "id": "rf%60%40",
      "type": "unique_id",
      "unique_id": {
       "prefix": "LS",
-      "number": 2167
+      "number": 2152
      }
     },
     "ID": {
@@ -216,7 +288,7 @@
         "type": "unique_id",
         "unique_id": {
          "prefix": "TASK",
-         "number": 7541
+         "number": 7525
         }
        }
       ],
@@ -235,7 +307,7 @@
          {
           "type": "text",
           "text": {
-           "content": "Отгрузки на перемещение: вспомогательное перемещение для стоянок ГАИП",
+           "content": "Кузовной цех. Смещение списка статусов таблицы.",
            "link": null
           },
           "annotations": {
@@ -246,7 +318,7 @@
            "code": false,
            "color": "default"
           },
-          "plain_text": "Отгрузки на перемещение: вспомогательное перемещение для стоянок ГАИП",
+          "plain_text": "Кузовной цех. Смещение списка статусов таблицы.",
           "href": null
          }
         ]
@@ -258,7 +330,7 @@
     "Development": {
      "id": "t%3Ctf",
      "type": "number",
-     "number": 0
+     "number": 0.0625
     },
     "DEV": {
      "id": "up_%5E",
@@ -269,9 +341,9 @@
        {
         "type": "select",
         "select": {
-         "id": "f861b132-c0b7-41f2-a030-118b3b990b73",
-         "name": "Шабунин Игорь",
-         "color": "pink"
+         "id": "3d9ca6c0-e61b-4507-b649-d822baab1fd2",
+         "name": "Сергей Дехтеренок",
+         "color": "blue"
         }
        }
       ],
@@ -286,7 +358,7 @@
     "Testing": {
      "id": "zSDh",
      "type": "number",
-     "number": 0
+     "number": 0.0125
     },
     "Name": {
      "id": "title",
@@ -295,7 +367,7 @@
       {
        "type": "text",
        "text": {
-        "content": "Sprint: Отгрузки на перемещение: вспомогательное перемещение для стоянок ГАИП [43fe17b6-8482-80a2-bf5f-c36a9cc02c41]",
+        "content": "Sprint: Кузовной цех. Смещение ветки статусов при выборе автомобилей в таблице. [43ee17b6-8482-802c-81fa-fdb0edc32915]",
         "link": null
        },
        "annotations": {
@@ -306,39 +378,39 @@
         "code": false,
         "color": "default"
        },
-       "plain_text": "Sprint: Отгрузки на перемещение: вспомогательное перемещение для стоянок ГАИП [43fe17b6-8482-80a2-bf5f-c36a9cc02c41]",
+       "plain_text": "Sprint: Кузовной цех. Смещение ветки статусов при выборе автомобилей в таблице. [43ee17b6-8482-802c-81fa-fdb0edc32915]",
        "href": null
       }
      ]
     }
    },
-   "url": "https://app.notion.com/p/Sprint-43fe17b6-8482-80a2-bf-43fe17b6848281a5b597eee60ce9e543",
+   "url": "https://app.notion.com/p/Sprint-43ee17b6-8482-802c--43ee17b6848281b4ac23d12c1c690616",
    "public_url": null
   },
   2069
  ],
- "last_title": "Sprint №22295(51306388835) 23.12.2026 13:14:25",
- "last_at": "2026-12-23T13:14:25.346319+03:00",
+ "last_title": "Sprint №22296(51307361988) 23.12.2026 13:18:52",
+ "last_at": "2026-12-23T13:18:52.671942+03:00",
  "last_created": 0,
  "last_updated": 1,
  "last_failed": 0,
  "last_skipped": 2068,
- "last_duration_s": 11.1,
+ "last_duration_s": 10.7,
  "last_archived_empty": 0,
  "last_archived_dup": 0,
  "last_archived_unlinked": 0,
  "last_unknown_statuses": [],
- "a19_conflicts": 1,
+ "a19_conflicts": 0,
  "mode": "incremental",
- "snapshot_generated_at": "2026-12-23T10:14:14Z",
+ "snapshot_generated_at": "2026-12-23T10:18:40Z",
  "resumed": false,
  "resume_skipped": 0,
- "runs_total": 17467,
- "runs_ok": 17192,
+ "runs_total": 17468,
+ "runs_ok": 17193,
  "runs_error": 0,
  "created_total": 515,
- "updated_total": 119,
- "skipped_total": 32020608,
+ "updated_total": 120,
+ "skipped_total": 32022676,
  "failed_total": 0,
- "last_ok_at": "2026-12-23T10:14:36.000Z"
+ "last_ok_at": "2026-12-23T10:19:03.000Z"
 }
