@@ -1,7 +1,7 @@
 {
  "last_run": 24248,
- "last_job": "52696753542",
- "last_title": "Sprint №24248(52696753542) 30.12.2026 09:43:26",
+ "last_job": "52696076757",
+ "last_title": "Sprint №24247(52696076757) 30.12.2026 09:38:30",
  "last_at": "2026-12-30T09:43:26.104751+03:00",
  "last_created": 0,
  "last_updated": 0,
@@ -18,7 +18,7 @@
  "resumed": false,
  "resume_skipped": 0,
  "runs_total": 19348,
- "runs_ok": 19033,
+ "runs_ok": 19032,
  "runs_error": 0,
  "created_total": 166,
  "updated_total": 366,
