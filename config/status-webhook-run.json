@@ -1,7 +1,7 @@
 {
  "events_total": 12692,
  "events_processed": 1947,
- "events_noop": 5439,
+ "events_noop": 5440,
  "events_skipped": 6014,
  "events_error": 0,
  "events_ping": 1891,
